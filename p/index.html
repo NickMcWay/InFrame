@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Made with InFrame</title>
+    <meta name="description" content="This photo was made with InFrame, the context selfie camera." />
+    <meta name="robots" content="noindex" />
+    <!-- Safari shows an Open / Get banner for the app at the top of the page. -->
+    <meta name="apple-itunes-app" content="app-id=6752608372" />
+    <link rel="icon" href="../assets/1024.png" />
+    <style>
+      :root { color-scheme: light dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+        background: #0f0d1a; color: #fff; padding: 24px;
+      }
+      main { width: 100%; max-width: 380px; text-align: center; }
+      img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 30px rgba(0,0,0,.4); }
+      h1 { font-size: 26px; margin: 20px 0 8px; }
+      p { color: rgba(255,255,255,.72); line-height: 1.5; margin: 0 0 28px; }
+      a.button {
+        display: block; padding: 15px 18px; border-radius: 14px; font-weight: 600; font-size: 17px;
+        text-decoration: none; margin-bottom: 12px;
+      }
+      .primary { background: #fff; color: #0f0d1a; }
+      .secondary { background: rgba(255,255,255,.12); color: #fff; }
+      small { display: block; color: rgba(255,255,255,.5); margin-top: 16px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="../assets/1024.png" alt="InFrame app icon" />
+      <h1>Made with InFrame</h1>
+      <p>The scene and the selfie in one shot. Capture the moment and your reaction at the same time.</p>
+      <a class="button primary" href="https://apps.apple.com/app/id6752608372">Get InFrame on the App Store</a>
+      <a class="button secondary" id="open" href="inframe://">Open this photo in InFrame</a>
+      <small>Opening the photo works on the phone that took it.</small>
+    </main>
+    <script>
+      // Forward the photo id from the QR code (?i=...) to the app's own link.
+      // Only allow the characters the app writes (base64url or a UUID).
+      var id = new URLSearchParams(location.search).get("i") || "";
+      if (/^[A-Za-z0-9_-]{1,64}$/.test(id)) {
+        document.getElementById("open").href = "inframe://p/" + id;
+      }
+    </script>
+  </body>
+</html>
