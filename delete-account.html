@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delete your InFrame account</title>
+    <meta name="description" content="How to delete your InFrame Circles account and the data that goes with it." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <header class="contact-header">
+      <div class="contact-header__inner">
+        <a class="contact-header__home" href="index.html">← Back to InFrame</a>
+        <p class="section__eyebrow">Account deletion</p>
+        <h1 class="contact-header__title">Delete your InFrame account</h1>
+        <p class="contact-header__lead">
+          InFrame (by Niels Weggeman) only creates an account when you sign in to <strong>Circles</strong>, the feature for
+          sharing photos with friends. The camera works without an account. Here is how to delete your Circles account and
+          its data.
+        </p>
+      </div>
+    </header>
+    <main>
+      <section class="section contact-info">
+        <div class="contact-info__card">
+          <h2>Delete it in the app</h2>
+          <ol class="contact-info__list">
+            <li>Open InFrame and go to <strong>Circles</strong>.</li>
+            <li>Tap the account icon at the top to open <strong>Circles account</strong>.</li>
+            <li>Tap <strong>Delete account</strong> and confirm.</li>
+          </ol>
+          <p>Your account and data are deleted straight away.</p>
+
+          <h2>Can't use the app?</h2>
+          <p>
+            Email <a href="mailto:3dlight.mail@gmail.com?subject=Delete%20my%20InFrame%20account">3dlight.mail@gmail.com</a>
+            with the subject "Delete my InFrame account" and the name you use in Circles. We delete the account within 30 days
+            and confirm by email.
+          </p>
+
+          <h2>What is deleted</h2>
+          <ul class="contact-info__list">
+            <li>Your Circles account and sign-in link (Google or Apple).</li>
+            <li>Your profile: display name, public key, time zone, push tokens and block list.</li>
+            <li>Your rough location (city and a 5 km area), if you turned it on.</li>
+            <li>Circles you host, with their moments and photos. You leave every other circle.</li>
+            <li>Pending join requests, and the circle photos stored on your phone.</li>
+          </ul>
+
+          <h2>What is kept, and for how long</h2>
+          <ul class="contact-info__list">
+            <li>
+              Photos you shared in circles hosted by others stay with the members who already received them. The encrypted
+              copy on our server is removed automatically within 14 days.
+            </li>
+            <li>Reports about content that broke the rules may be kept for as long as needed to handle abuse.</li>
+            <li>Photos in your gallery that were never shared stay on your phone until you delete them or remove the app.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer__content">
+        <span class="footer__brand">© <span id="year"></span> InFrame Labs</span>
+        <div class="footer__links">
+          <a href="contact.html">Contact</a>
+          <a href="PRIVACY_POLICY.html">Privacy Policy</a>
+          <a href="TERMS_OF_USE.html">Terms of Use</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
