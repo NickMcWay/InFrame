@@ -1,9 +1,9 @@
 # InFrame Privacy Policy
 
-**Last updated:** October 12, 2025
+**Last updated:** December 19, 2026
 
 ## 1. Introduction
-InFrame (the "App") is a mobile photography experience created and operated by Wayman Design / 3D Light ("Wayman Design," "we," "us," or "our"). The App lets you capture a scene with the rear camera, take a selfie with the front camera, and automatically combine the two into a single composite image. This Privacy Policy explains how we handle personal data when you use InFrame.
+InFrame (the "App"), available for iPhone and Android, is a mobile photography experience created and operated by Wayman Design / 3D Light ("Wayman Design," "we," "us," or "our"). The App lets you capture a scene with the rear camera, take a selfie with the front camera, and automatically combine the two into a single composite image. With the optional **Circles** feature you can sign in and share photos privately with small groups of friends. This Privacy Policy explains how we handle personal data when you use InFrame.
 
 Wayman Design / 3D Light is the data controller for the personal data processed through the App for users in the European Economic Area (EEA), the United Kingdom, and Switzerland. You can contact us at **3dlight.mail@gmail.com** with any privacy questions or to exercise your rights.
 
@@ -18,6 +18,10 @@ We strive to keep the data we handle to a minimum. The table below summarizes th
 | Optional Location Tags | Approximate or precise location metadata attached to a photo, associated place name | Device sensors (GPS, Wi-Fi) when you grant location permission | Let you organize and remember where a composite was created, display location captions | Stored locally within the photo metadata. Not transmitted unless you share the image | None by default |
 | App Preferences & Entitlements | In-app settings (e.g., whether to save originals), onboarding state, ad frequency counter, subscription/upgrade status | Your in-app selections and Apple StoreKit responses | Remember your choices, determine whether to display ads, apply ad-free upgrades | Stored locally using Apple’s secure sandbox (UserDefaults, Keychain). Not transmitted to our servers | None |
 | Purchase & Subscription Records | Transaction identifiers, product identifiers, purchase date, subscription status, refunds | Apple StoreKit and App Store receipts | Validate purchases, enable premium features, handle support requests, meet accounting and legal obligations | Stored on your device and within Apple’s systems. May be temporarily processed by Wayman Design when you contact support | Apple (United States, EU, and other regions where Apple operates App Store infrastructure); payment details remain with Apple |
+| **Circles account (optional)** | Account ID from Firebase Authentication, sign-in provider (Google or Apple), display name you choose, public encryption key, time zone, platform (iOS/Android), push notification tokens, list of people you blocked | You, when you sign in to Circles with Google or Apple | Create and secure your account, show your name to members of your circles, deliver notifications outside your quiet hours, let you block people | Transmitted to and stored on Google Firebase servers | Google LLC (Firebase Authentication, Cloud Firestore, Cloud Messaging); Apple Inc. if you use Sign in with Apple. We do not receive your email address from Apple, and only use Google sign-in to identify your account |
+| **Circles photos and posts (optional)** | Composite photos you share in a circle, circle names, membership, moments and post metadata (time, author name, optional place name) | You, when you share in a circle | Deliver your photos to the members of that circle | Photos are **end-to-end encrypted** on your device before upload, so we cannot see them. The encrypted copy is stored on Firebase for up to 14 days and then deleted. Members' phones keep their own copies | Google LLC (Firebase Storage and Cloud Firestore) |
+| **Rough location for Circles (optional)** | City name, country code and a roughly 5 km area (geohash) | Device location, only if you turn on "Use my rough location" | Suggest weather and seasonal moments near you. Circle members only ever see a city name | Transmitted to and stored on Firebase until you turn it off or delete your account | Google LLC (Cloud Firestore) |
+| **Content reports (optional)** | The post you report, its author, your account ID and the reason you give | You, when you report a post | Review abuse and enforce our Terms of Use | Stored on Firebase as long as needed to handle the report | Google LLC (Cloud Firestore) |
 | Advertising Identifiers & Event Data (optional) | Advertising ID (IDFA, if you grant tracking permission), device information, IP address, app interaction events, ad impressions/clicks | Automatically collected by the Google Mobile Ads SDK | Deliver ads, limit frequency, measure performance, detect fraud, comply with Apple’s SKAdNetwork | Transmitted securely to Google’s AdMob servers. Not stored by Wayman Design | Google LLC and its affiliated advertising partners (may process data in the United States, EU/EEA, and other countries where Google has facilities) |
 | **App Usage Analytics (Firebase Analytics)** | Aggregated app interaction events (screen views, feature usage, session duration), device model, OS version, app version, region-level location | Automatically collected by the Firebase Analytics SDK (Google LLC) | Understand how users interact with the App, improve usability and performance, detect bugs, and measure engagement | Stored locally and transmitted in anonymized form to Firebase servers | Google LLC (data centers in the United States, EU, and globally under Standard Contractual Clauses) |
 | Diagnostics & Error Logs (optional) | Crash reports, performance metrics, device model, OS version | Apple if you opt in to share crash reports, or Google if aggregated diagnostics are enabled | Maintain and improve stability, investigate and resolve issues | Stored locally and transmitted to Apple and/or Google subject to your opt-in choices. Accessed by Wayman Design only in aggregated form | Apple Inc. (global infrastructure) and Google LLC (global infrastructure) |
@@ -33,6 +37,9 @@ Where the GDPR or UK GDPR applies, we rely on the following legal bases:
 | Optional Location Tags | Your consent, which you can withdraw at any time in iOS Settings or within the App |
 | App Preferences & Entitlements | Our legitimate interests in providing a consistent user experience and preventing fraud |
 | Purchase & Subscription Records | Performance of a contract and compliance with legal obligations (tax and accounting requirements) |
+| Circles account, photos and posts | Performance of a contract (necessary to provide Circles when you choose to use it) |
+| Rough location for Circles | Your consent, which you can withdraw at any time in the App |
+| Content reports | Our legitimate interests in keeping Circles safe |
 | Advertising Identifiers & Event Data | Your consent for personalized advertising; our legitimate interests for non-personalized, contextual advertising and frequency capping |
 | **App Usage Analytics (Firebase Analytics)** | Our legitimate interests in analyzing aggregated usage trends and improving the App (data is anonymized and not used for tracking) |
 | Diagnostics & Error Logs | Our legitimate interests in maintaining and improving the App, subject to any consent you provide through Apple or Google |
@@ -43,6 +50,7 @@ If we need to process your personal data for a new purpose, we will update this 
 We work with carefully selected service providers to support the App:
 
 - **Apple Inc. (StoreKit, App Store, iCloud Photos, device services).** Handles purchases, in-app entitlements, and optional photo syncing or backups you initiate. Apple may process your data in the United States or other regions where it operates.
+- **Google LLC (Firebase Authentication, Cloud Firestore, Firebase Storage, Cloud Messaging, Google Sign-In).** Runs the optional Circles feature: your account, circle data, encrypted photos and push notifications.
 - **Google LLC (Google Mobile Ads / AdMob).** Provides banner and interstitial advertising, fraud prevention, and aggregated performance metrics. Google stores and processes data on servers located worldwide.
 - **Google LLC (Firebase Analytics).** Collects anonymous, aggregated usage statistics to help us understand how users interact with the App and to improve performance. Firebase Analytics data is not used to identify or track individuals across other apps or websites.
 
@@ -56,7 +64,7 @@ InFrame does not set cookies within the App. However, embedded SDKs may use simi
 - **Firebase Analytics SDK** records anonymous usage statistics (e.g., which screens are viewed and how long sessions last) to improve the App. This data is **aggregated and not linked** to identifiable users or other apps, and is **not used for tracking** or personalized advertising.
 - **Google Mobile Ads SDK** may store identifiers on your device and access Apple’s Advertising Identifier (IDFA) with your permission. This enables ad delivery, personalization (if you consent), and measurement.
 - **Apple App Tracking Transparency (ATT)** prompts you to grant or deny tracking permission. If you decline, Google AdMob is instructed to show non-personalized ads and restricts data use accordingly.
-- You can reset or limit ad tracking by visiting **Settings > Privacy & Security > Tracking** on iOS, or enable Limit Ad Tracking. You can also disable personalized ads within the App’s settings where available.
+- You can reset or limit ad tracking by visiting **Settings > Privacy & Security > Tracking** on iOS, or enable Limit Ad Tracking. On Android, go to **Settings > Privacy > Ads** to reset or delete your advertising ID. You can also disable personalized ads within the App’s settings where available.
 
 ## 6. Data Retention
 We retain data only as long as needed for the purposes described above:
@@ -96,9 +104,10 @@ If you are a California resident, you have the right to:
 To submit a request, email **3dlight.mail@gmail.com** and indicate you are a California resident. If you submit a deletion request, you can also delete local data directly by removing it within the App or uninstalling the App. We will verify your identity using information associated with your Apple ID or recent App activity. Authorized agents may submit requests on your behalf when accompanied by written authorization.
 
 ### Other Choices Available to All Users
-- **Permissions:** You can change camera, microphone, photo library, or location permissions at any time in **Settings > Privacy & Security** on your device. Some features will be unavailable without these permissions.
+- **Permissions:** You can change camera, microphone, photo library, or location permissions at any time in **Settings > Privacy & Security** on iPhone or **Settings > Apps > InFrame > Permissions** on Android. Some features will be unavailable without these permissions.
 - **Ad Preferences:** Use in-app settings or iOS Tracking controls to disable personalized advertising. We will continue to show contextual ads unless you purchase the ad-free upgrade.
-- **Data Deletion:** Delete photos and composites within the App or Photos app, or uninstall the App to remove local data.
+- **Data Deletion:** Delete photos and composites within the App or your gallery, or uninstall the App to remove local data.
+- **Circles Account Deletion:** In the App, open Circles, tap the account icon and choose **Delete account**. This deletes your account, profile, rough location, the circles you host and pending join requests straight away. You can also email us. See [how to delete your account](delete-account.html) for details.
 
 ## 8. Children’s Privacy
 InFrame is not directed to children under 13, or under 16 in jurisdictions where a higher age threshold applies. We do not knowingly collect personal data from children. If we learn that a child has provided personal data through the App, we will delete the data or take steps to obtain verifiable parental consent. Parents or guardians who believe their child has used the App without authorization should contact us at **3dlight.mail@gmail.com**.
