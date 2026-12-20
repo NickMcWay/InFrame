@@ -1,6 +1,6 @@
 # InFrame Privacy Policy
 
-**Last updated:** December 19, 2026
+**Last updated:** December 20, 2026
 
 ## 1. Introduction
 InFrame (the "App"), available for iPhone and Android, is a mobile photography experience created and operated by Wayman Design / 3D Light ("Wayman Design," "we," "us," or "our"). The App lets you capture a scene with the rear camera, take a selfie with the front camera, and automatically combine the two into a single composite image. With the optional **Circles** feature you can sign in and share photos privately with small groups of friends. This Privacy Policy explains how we handle personal data when you use InFrame.
@@ -23,10 +23,11 @@ We strive to keep the data we handle to a minimum. The table below summarizes th
 | **Rough location for Circles (optional)** | City name, country code and a roughly 5 km area (geohash) | Device location, only if you turn on "Use my rough location" | Suggest weather and seasonal moments near you. Circle members only ever see a city name | Transmitted to and stored on Firebase until you turn it off or delete your account | Google LLC (Cloud Firestore) |
 | **Content reports (optional)** | The post you report, its author, your account ID and the reason you give | You, when you report a post | Review abuse and enforce our Terms of Use | Stored on Firebase as long as needed to handle the report | Google LLC (Cloud Firestore) |
 | Advertising Identifiers & Event Data (optional) | Advertising ID (IDFA, if you grant tracking permission), device information, IP address, app interaction events, ad impressions/clicks | Automatically collected by the Google Mobile Ads SDK | Deliver ads, limit frequency, measure performance, detect fraud, comply with Apple’s SKAdNetwork | Transmitted securely to Google’s AdMob servers. Not stored by Wayman Design | Google LLC and its affiliated advertising partners (may process data in the United States, EU/EEA, and other countries where Google has facilities) |
+| **Install measurement for our Meta ads (optional)** | App install and first-open event, first completed photo, Premium purchase (amount and currency), device and app information, install referrer, IP address, and the advertising ID (IDFA only if you grant tracking permission) | Automatically collected by the Meta SDK, **only after you consent** in the in-app privacy choices | Measure whether our own ads on Facebook and Instagram lead to app installs, and improve those campaigns. Not used to show ads inside InFrame | Transmitted securely to Meta. Not stored by Wayman Design. If you do not consent, the Meta SDK stays off; on iOS Apple's SKAdNetwork may still report installs to Meta in aggregated, anonymous form | Meta Platforms Ireland Ltd. and Meta Platforms, Inc. (may process data in the United States and other countries) |
 | **App Usage Analytics (Firebase Analytics)** | Aggregated app interaction events (screen views, feature usage, session duration), device model, OS version, app version, region-level location | Automatically collected by the Firebase Analytics SDK (Google LLC) | Understand how users interact with the App, improve usability and performance, detect bugs, and measure engagement | Stored locally and transmitted in anonymized form to Firebase servers | Google LLC (data centers in the United States, EU, and globally under Standard Contractual Clauses) |
 | Diagnostics & Error Logs (optional) | Crash reports, performance metrics, device model, OS version | Apple if you opt in to share crash reports, or Google if aggregated diagnostics are enabled | Maintain and improve stability, investigate and resolve issues | Stored locally and transmitted to Apple and/or Google subject to your opt-in choices. Accessed by Wayman Design only in aggregated form | Apple Inc. (global infrastructure) and Google LLC (global infrastructure) |
 
-We do **not** intentionally collect contact lists, account passwords, or the contents of personal communications. We do not sell or share your personal information for cross-context behavioral advertising.
+We do **not** intentionally collect contact lists, account passwords, or the contents of personal communications. We do not sell your personal information. With your consent, we share limited app events and the advertising ID with Meta only to measure our own ad campaigns (see above).
 
 ## 3. Legal Bases for Processing (EEA/UK)
 Where the GDPR or UK GDPR applies, we rely on the following legal bases:
@@ -41,6 +42,7 @@ Where the GDPR or UK GDPR applies, we rely on the following legal bases:
 | Rough location for Circles | Your consent, which you can withdraw at any time in the App |
 | Content reports | Our legitimate interests in keeping Circles safe |
 | Advertising Identifiers & Event Data | Your consent for personalized advertising; our legitimate interests for non-personalized, contextual advertising and frequency capping |
+| **Install measurement for our Meta ads** | Your consent, given in the in-app privacy choices; you can withdraw it at any time in Settings |
 | **App Usage Analytics (Firebase Analytics)** | Our legitimate interests in analyzing aggregated usage trends and improving the App (data is anonymized and not used for tracking) |
 | Diagnostics & Error Logs | Our legitimate interests in maintaining and improving the App, subject to any consent you provide through Apple or Google |
 
@@ -52,6 +54,7 @@ We work with carefully selected service providers to support the App:
 - **Apple Inc. (StoreKit, App Store, iCloud Photos, device services).** Handles purchases, in-app entitlements, and optional photo syncing or backups you initiate. Apple may process your data in the United States or other regions where it operates.
 - **Google LLC (Firebase Authentication, Cloud Firestore, Firebase Storage, Cloud Messaging, Google Sign-In).** Runs the optional Circles feature: your account, circle data, encrypted photos and push notifications.
 - **Google LLC (Google Mobile Ads / AdMob).** Provides banner and interstitial advertising, fraud prevention, and aggregated performance metrics. Google stores and processes data on servers located worldwide.
+- **Meta Platforms Ireland Ltd. (Meta SDK).** With your consent, measures whether our ads on Facebook and Instagram lead to installs. Meta acts under its own terms and may transfer data to the United States under the EU-U.S. Data Privacy Framework and Standard Contractual Clauses.
 - **Google LLC (Firebase Analytics).** Collects anonymous, aggregated usage statistics to help us understand how users interact with the App and to improve performance. Firebase Analytics data is not used to identify or track individuals across other apps or websites.
 
 When data leaves your home country, it may be processed in countries that do not provide the same level of data protection as your jurisdiction. Where the GDPR requires it, we rely on European Commission Standard Contractual Clauses, Apple’s and Google’s published Data Processing Agreements, and other safeguards to protect personal data transferred outside the EEA/UK.
@@ -63,6 +66,7 @@ InFrame does not set cookies within the App. However, embedded SDKs may use simi
 
 - **Firebase Analytics SDK** records anonymous usage statistics (e.g., which screens are viewed and how long sessions last) to improve the App. This data is **aggregated and not linked** to identifiable users or other apps, and is **not used for tracking** or personalized advertising.
 - **Google Mobile Ads SDK** may store identifiers on your device and access Apple’s Advertising Identifier (IDFA) with your permission. This enables ad delivery, personalization (if you consent), and measurement.
+- **Meta SDK** stays switched off until you consent. It then records a few events (install and first open, your first InFrame photo, a Premium purchase) and, on iOS only with tracking permission, the IDFA, so we can see which of our Meta ads lead to installs.
 - **Apple App Tracking Transparency (ATT)** prompts you to grant or deny tracking permission. If you decline, Google AdMob is instructed to show non-personalized ads and restricts data use accordingly.
 - You can reset or limit ad tracking by visiting **Settings > Privacy & Security > Tracking** on iOS, or enable Limit Ad Tracking. On Android, go to **Settings > Privacy > Ads** to reset or delete your advertising ID. You can also disable personalized ads within the App’s settings where available.
 
@@ -73,6 +77,7 @@ We retain data only as long as needed for the purposes described above:
 - **App preferences and entitlements** remain until you reset the App or delete it. If you reinstall the App on the same Apple ID, StoreKit may restore prior purchases.
 - **Purchase and subscription records** are retained for the duration of your subscription or entitlement plus up to seven (7) years to meet accounting, audit, and legal requirements.
 - **Advertising identifiers and event data** are retained by Google for the shorter of thirteen (13) months or the period required to fulfill the purposes described above, after which data is aggregated or deleted according to Google’s policies.
+- **Install measurement data** is retained by Meta according to its own policies (see Meta's Privacy Policy); we only see aggregated campaign results.
 - **Diagnostics and error logs** provided by Apple or Google are stored for up to twenty-four (24) months, unless a shorter period is required by those services.
 
 When data is no longer needed, it is deleted or anonymized.
