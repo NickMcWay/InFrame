@@ -28,7 +28,7 @@ You agree not to:
 - You are responsible for managing subscriptions in your Apple ID account settings.
 
 ## 7. Advertising
-- The free tier displays Google-served ads. By using the App with ads enabled, you acknowledge that Google may collect data as described in the Privacy Policy.
+- The free tier displays Google-served ads to people aged 16 or older. By using the App with ads enabled, you acknowledge that Google may collect data as described in the Privacy Policy.
 - Purchasing premium access removes ads from future sessions after entitlement confirmation.
 
 ## 8. Termination
@@ -45,7 +45,7 @@ TO THE EXTENT PERMITTED BY LAW, WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPEC
 You agree to indemnify and hold us harmless from claims arising out of your misuse of the App, violation of these Terms, or infringement of third-party rights.
 
 ## 12. Governing Law
-These Terms are governed by the laws of _Your Jurisdiction_, excluding its conflict-of-law principles. You consent to the exclusive jurisdiction of the courts located in _Your Venue_.
+These Terms are governed by the laws of the Netherlands. Disputes can be brought before the competent court in the Netherlands. If you are a consumer, you keep the protection of the mandatory law of the country where you live, and you can also go to the court there.
 
 ## 13. Changes to These Terms
 We may update these Terms at any time. Continued use after changes become effective constitutes acceptance. We will notify you in-App or via TestFlight notes when we make material changes.
