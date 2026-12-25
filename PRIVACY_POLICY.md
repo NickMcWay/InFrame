@@ -11,6 +11,8 @@ Wayman Design / 3D Light is the data controller for the personal data processed 
 
 You can contact us at **3dlight.mail@gmail.com** with any privacy questions or to exercise your rights.
 
+**App versions:** the age question, and the rules for people of 15 or younger that follow from it, arrive with the first App version released after December 25, 2026. Earlier versions do not ask your age. Update the App to get them.
+
 This Privacy Policy applies to all users worldwide. Certain sections highlight additional rights that apply specifically to residents of the EEA/UK (under the GDPR/UK GDPR) and California (under the CCPA/CPRA).
 
 ## 2. Data We Collect and How We Use It
@@ -92,7 +94,7 @@ We retain data only as long as needed for the purposes described above:
 - **Circles**: shared photos are deleted from our servers after at most 14 days, and answered requests to send a photo again after 30 days. The record of a moment or post stays as long as the circle exists. Your profile stays until you delete your account.
 - **Content reports** are deleted after one year.
 - **Circles you joined or left**: we remember which circles you asked to join or left, and the names you used there, so we can remove your name when you delete your account. This is deleted with your account or with the circle.
-- **Usage statistics** are kept by Google Firebase for `[CHECK IN FIREBASE: 2 or 14 months]`.
+- **Usage statistics** are kept by Google Firebase for at most 14 months.
 - **Invite data**: your invite code, count and ad-free time are deleted with your account. The hashed value showing that a phone was counted is deleted after 30 days (iPhone) or two years (Android).
 - **Diagnostics and error logs** provided by Apple or Google are stored for up to twenty-four (24) months, unless a shorter period is required by those services.
 
