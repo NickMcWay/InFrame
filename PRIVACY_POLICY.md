@@ -7,7 +7,7 @@ InFrame (the "App"), available for iPhone and Android, is a mobile photography e
 
 Wayman Design / 3D Light is the data controller for the personal data processed through the App for users in the European Economic Area (EEA), the United Kingdom, and Switzerland.
 
-**Controller:** `[LEGAL NAME, as registered with the Chamber of Commerce]`, `[POSTAL ADDRESS]`, the Netherlands.
+**Controller:** Wayman Design, registered with the Dutch Chamber of Commerce (KvK) under number 72334290, `[POSTAL ADDRESS]`, the Netherlands.
 
 You can contact us at **3dlight.mail@gmail.com** with any privacy questions or to exercise your rights.
 
