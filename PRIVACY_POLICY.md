@@ -1,9 +1,9 @@
 # InFrame Privacy Policy
 
-**Last updated:** December 25, 2026
+**Last updated:** December 27, 2026
 
 ## 1. Introduction
-InFrame (the "App"), available for iPhone and Android, is a mobile photography experience created and operated by Wayman Design / 3D Light ("Wayman Design," "we," "us," or "our"). The App lets you capture a scene with the rear camera, take a selfie with the front camera, and automatically combine the two into a single composite image. With the optional **Circles** feature you can sign in and share photos privately with small groups of friends. This Privacy Policy explains how we handle personal data when you use InFrame.
+InFrame (the "App"), available for iPhone and Android, is a mobile photography experience created and operated by Wayman Design / 3D Light ("Wayman Design," "we," "us," or "our"). The App lets you capture a scene with the rear camera, take a selfie with the front camera, and automatically combine the two into a single composite image. You can use the camera without an account. Sign in to share privately in a group (Circles) or a two-person album (Friends). Both use the same account. This Privacy Policy explains how we handle personal data when you use InFrame.
 
 Wayman Design / 3D Light is the data controller for the personal data processed through the App for users in the European Economic Area (EEA), the United Kingdom, and Switzerland.
 
@@ -11,7 +11,7 @@ Wayman Design / 3D Light is the data controller for the personal data processed 
 
 You can contact us at **3dlight.mail@gmail.com** with any privacy questions or to exercise your rights.
 
-**App versions:** the age question, and the rules for people of 15 or younger that follow from it, arrive with the first App version released after December 25, 2026. Earlier versions do not ask your age. Update the App to get them.
+**Which version do you use?** The release with the Friends tab requires you to confirm you are at least 16 before continuing. Older releases may have a different age screen or none at all. The features below apply when available in your version.
 
 This Privacy Policy applies to all users worldwide. Certain sections highlight additional rights that apply specifically to residents of the EEA/UK (under the GDPR/UK GDPR) and California (under the CCPA/CPRA).
 
@@ -20,13 +20,15 @@ We strive to keep the data we handle to a minimum. The table below summarizes th
 
 | Data Category | Data Elements | Source | Purpose of Processing | Stored on Device or Transmitted? | Third-Party Recipients & Processing Locations |
 |---------------|---------------|--------|------------------------|----------------------------------|-----------------------------------------------|
-| Scene Photos, Selfies & Composites | Photos you capture with the rear and front cameras, optional originals saved to the Photos app, generated composite images, timestamps | Device cameras and your photo library | Provide core functionality: capture, edit, preview, and export composite images you request | Stored locally on your device. Only transmitted when you choose to share or back up via Apple services or other apps | None. If you share externally, the recipient app or service becomes a separate controller |
+| Scene Photos, Selfies & Composites | Photos you capture with the rear and front cameras, optional originals saved to the Photos app, generated composite images, timestamps | Device cameras and your photo library | Provide core functionality: capture, edit, preview, and export composite images you request | Stored locally on your device. You can send a copy through Friends or Circles as described below, or use other apps and backup services. | Google Firebase for in-app sharing. If you share externally, the recipient app or service becomes a separate controller |
 | Optional Location Tags | Approximate or precise location metadata attached to a photo, associated place name | Device sensors (GPS, Wi-Fi) when you grant location permission | Let you organize and remember where a composite was created, display location captions | Stored locally with the photo. To turn a location into a place name, your phone sends the coordinates to the map service of its maker. Otherwise not transmitted unless you share the image | Apple Inc. (iPhone) or Google LLC (Android), to find the place name |
-| App Preferences & Entitlements | In-app settings (e.g., whether to save originals), onboarding state, **your age group (15 or younger, or 16 or older)**, ad frequency counter, subscription/upgrade status | Your in-app selections and responses from Apple StoreKit or Google Play Billing | Remember your choices, determine whether to display ads, apply ad-free upgrades | Stored locally on your device. Not transmitted to our servers | None |
+| App Preferences & Entitlements | In-app settings (e.g., whether to save originals), onboarding state, **your 16+ confirmation**, ad frequency counter, subscription/upgrade status | Your in-app selections and responses from Apple StoreKit or Google Play Billing | Remember your choices, determine whether to display ads, apply ad-free upgrades | Stored locally on your device. Not transmitted to our servers | None |
 | Purchase & Subscription Records | Transaction identifiers, product identifiers, purchase date, subscription status, refunds | Apple StoreKit and App Store receipts, or Google Play Billing | Validate purchases, enable premium features, handle support requests, meet accounting and legal obligations | Stored on your device and within the systems of Apple or Google. May be temporarily processed by us when you contact support | Apple Inc. or Google LLC; payment details remain with them |
 | **Circles account (optional)** | Account ID from Firebase Authentication, sign-in provider (Google or Apple), the email address of your Google account if you sign in with Google, display name you choose, public encryption key, time zone, platform (iOS/Android), push notification tokens, list of people you blocked | You, when you sign in to Circles with Google or Apple | Create and secure your account, show your name to members of your circles, deliver notifications outside your quiet hours, let you block people | Transmitted to and stored on Google Firebase servers | Google LLC (Firebase Authentication, Cloud Firestore, Cloud Messaging); Apple Inc. if you use Sign in with Apple. We do not ask Apple for your email address. With Google sign-in, Firebase Authentication keeps the email address with your account; we do not show it to anyone or use it for marketing |
 | **Circles profile picture (optional)** | The picture you choose for yourself in Circles | You, when you set a picture | Show members of your circles who you are | The picture is **end-to-end encrypted** on your device before upload, so we cannot see it. The encrypted copy is stored on Firebase until you remove or replace the picture, leave the circle or delete your account. Members' phones may keep a copy | Google LLC (Cloud Firestore) |
-| **Circles photos and posts (optional)** | Composite photos you share in a circle, circle names, membership, moments and post metadata (time, author name, optional place name, and optionally which members were there) | You, when you share in a circle | Deliver your photos to the members of that circle | Photos, place names and who was there are **end-to-end encrypted** on your device before upload, so we cannot see them. The encrypted copy is stored on Firebase for up to 14 days and then deleted. Members' phones keep their own copies. The record of a moment or post (time, author name) stays as long as the circle exists, because the App uses it to show memories | Google LLC (Firebase Storage and Cloud Firestore) |
+| **Friends and Circles posts** | Photos, optional notes in Friends, album and member names, capture dates, places, companions, membership, author IDs, post times and download receipts | You and other members | Deliver posts to members and show shared memories | The app encrypts photos and notes end to end before upload. Members can read them and keep copies. Firebase processes delivery records, including IDs and timestamps. Older posts may include readable display names. | Google LLC (Firebase Storage and Cloud Firestore) |
+| **Friend requests** | Sender and recipient account IDs, shared circle ID and sender’s public encryption key | A member of your circle | Notify the recipient and create a private album if accepted | Stored in Firebase. Only the two participants can read the request in the app. | Google LLC (Firestore and Cloud Messaging) |
+| **Reactions and photo removal requests** | Reaction and account ID, or requester and author IDs, post reference, time and request status | You or another member | Show reactions to members and let someone privately ask the author to remove a photo | Stored in Firestore. Other members can see reactions. The requester and author can see the removal request. A request does not automatically delete a photo. | Google LLC (Cloud Firestore) |
 | **Rough location for Circles (optional)** | City name, country code and a roughly 5 km area (geohash) | Device location, only if you turn on "Use my rough location" | Suggest weather and seasonal moments near you. Circle members only ever see a city name | Transmitted to and stored on Firebase until you turn it off or delete your account | Google LLC (Cloud Firestore); Apple Inc. (Apple Weather) receives the approximate area to look up the weather, without your name or account |
 | **Place suggestions in Circles (optional, iPhone)** | Your location | Device location, only if you turn on place suggestions | Suggest a moment at a place you visit | Your phone asks Apple's map service for places near you. We do not receive your location | Apple Inc. (Apple Maps) |
 | **Towns on the Circles map (optional)** | Place names that members added to photos in your circles | Place names in circles you belong to | Find where a town is, so the photos can be shown on a map in that circle | Your phone sends only the place name to a map service, once per place: Apple's on iPhone, and the one built into your phone on Android, usually Google's. The result is stored on your device | Apple Inc. (Apple Maps) on iPhone; usually Google LLC (Android's location services) on Android |
@@ -37,7 +39,7 @@ We strive to keep the data we handle to a minimum. The table below summarizes th
 | **App Usage Analytics (Firebase Analytics, optional, iPhone)** | App interaction events (screen views, feature usage, session duration), a random identifier for the App on your device, device model, OS version, app version, approximate region | Collected by the Firebase Analytics SDK **only after you turn on "Share usage statistics"**, and never from people of 15 or younger | Understand how the App is used and improve it | Transmitted to Firebase. We only look at totals, but the data is linked to a random identifier, so it is not anonymous | Google LLC (United States, EU, and other countries) |
 | Diagnostics & Error Logs (optional) | Crash reports, performance metrics, device model, OS version | Apple or Google, if you chose in your device settings to share them with app developers | Maintain and improve stability, investigate and resolve issues | Collected by Apple or Google. We see them in their developer tools | Apple Inc. and Google LLC (global infrastructure) |
 
-We do **not** intentionally collect contact lists, account passwords, or the contents of personal communications. We do not sell your personal information. With your consent, we share limited app events and the advertising ID with Meta only to measure our own ad campaigns (see above).
+We do **not** intentionally collect contact lists or account passwords. We do not sell your personal information. With your consent, we share limited app events and the advertising ID with Meta only to measure our own ad campaigns (see above).
 
 ## 3. Legal Bases for Processing (EEA/UK)
 Where the GDPR or UK GDPR applies, we rely on the following legal bases:
@@ -48,7 +50,8 @@ Where the GDPR or UK GDPR applies, we rely on the following legal bases:
 | Optional Location Tags | Your consent, which you can withdraw at any time in the settings of your device or within the App |
 | App Preferences & Entitlements | Performance of a contract. For the age group: our legitimate interest in asking for consent only from people who can give it |
 | Purchase & Subscription Records | Performance of a contract and compliance with legal obligations (tax and accounting requirements) |
-| Circles account, profile picture, photos and posts | Performance of a contract (necessary to provide Circles when you choose to use it) |
+| Friends and Circles accounts, profiles, albums, posts, notes, reactions and requests you send | Performance of our contract with you to provide the sharing features you choose. |
+| Incoming friend and removal requests | Our legitimate interests and those of members in connecting people who already share a circle and enabling private requests about unwanted photos. We limit access to the participants and you may object (section 7). |
 | Rough location and place suggestions for Circles | Your consent, which you can withdraw at any time in the App |
 | Finding towns for the Circles map | Performance of a contract (necessary to show the map in Circles) |
 | Content reports | Our legitimate interests in keeping Circles safe |
@@ -64,7 +67,7 @@ If we need to process your personal data for a new purpose, we will update this 
 We work with carefully selected service providers to support the App:
 
 - **Apple Inc. (StoreKit, App Store, iCloud Photos, Apple Maps, Apple Weather, device services).** Handles purchases, finding places and towns on a map, weather for Circles, in-app entitlements, and optional photo syncing or backups you initiate. Apple may process your data in the United States or other regions where it operates.
-- **Google LLC (Firebase Authentication, Cloud Firestore, Firebase Storage, Cloud Messaging, Google Sign-In).** Runs the optional Circles feature: your account, circle data, encrypted photos and push notifications.
+- **Google LLC (Firebase Authentication, Cloud Firestore, Firebase Storage, Cloud Messaging, Google Sign-In).** Runs the optional Friends and Circles features: your account, circle data, encrypted photos and push notifications.
 - **Google LLC (Google Play Billing, Android location services).** Handles purchases, place names and finding towns for the Circles map on Android.
 - **Google LLC (Google Mobile Ads / AdMob).** Only for people aged 16 or older. Provides banner and interstitial advertising, fraud prevention, and aggregated performance metrics. Google stores and processes data on servers located worldwide.
 - **Meta Platforms Ireland Ltd. (Meta SDK).** With your consent, measures whether our ads on Facebook and Instagram lead to installs. Meta acts under its own terms and may transfer data to the United States under the EU-U.S. Data Privacy Framework and Standard Contractual Clauses.
@@ -91,7 +94,10 @@ We retain data only as long as needed for the purposes described above:
 - **Purchase and subscription records** are retained for the duration of your subscription or entitlement plus up to seven (7) years to meet accounting, audit, and legal requirements.
 - **Advertising identifiers and event data** are retained by Google for the shorter of thirteen (13) months or the period required to fulfill the purposes described above, after which data is aggregated or deleted according to Google’s policies.
 - **Install measurement data** is retained by Meta according to its own policies (see Meta's Privacy Policy); we only see aggregated campaign results.
-- **Circles**: shared photos are deleted from our servers after at most 14 days, and answered requests to send a photo again after 30 days. The record of a moment or post stays as long as the circle exists. Your profile stays until you delete your account.
+- **Friends and Circles** use temporary delivery storage. Encrypted photo files are scheduled for deletion after delivery or after 14 days per upload. A resend creates another delivery copy. Scheduled cleanup can take additional time. Downloaded copies on members’ devices are separate. Fulfilled resend requests are scheduled for deletion after 30 days.
+- **Posts and notes** can remain until the post or album is deleted. This includes encrypted notes and post metadata even after the delivery file expires. Reactions can remain until removed, the associated moment or album is deleted, or the reacting account is erased.
+- **Friend requests** remain until accepted, deleted or either account is erased. **Photo removal requests**, including dismissed requests, can remain until the album or either account is deleted. Contact us if a request remains unresolved or you want to exercise your rights directly.
+- **Your profile** remains until you delete your account.
 - **Content reports** are deleted after one year.
 - **Circles you joined or left**: we remember which circles you asked to join or left, and the names you used there, so we can remove your name when you delete your account. This is deleted with your account or with the circle.
 - **Usage statistics** are kept by Google Firebase for at most 14 months.
@@ -130,18 +136,13 @@ To submit a request, email **3dlight.mail@gmail.com** and indicate you are a Cal
 - **Permissions:** You can change camera, microphone, photo library, or location permissions at any time in **Settings > Privacy & Security** on iPhone or **Settings > Apps > InFrame > Permissions** on Android. Some features will be unavailable without these permissions.
 - **Ad Preferences:** Use Settings > Privacy & ads in the App, or the tracking controls of your device, to change your choices. If you refuse consent, ads are limited or not shown.
 - **Data Deletion:** Delete photos and composites within the App or your gallery, or uninstall the App to remove local data.
-- **Circles Account Deletion:** In the App, open Circles, tap the account icon and choose **Delete account**. This deletes your account, profile, rough location, the circles you host and pending join requests. In circles hosted by others your name becomes "Former member", and your account ID is taken off reports you made. Photos you shared there stay with the members who have them. You can also email us. See [how to delete your account](delete-account.html) for details.
+- **Account deletion** covers both Friends and Circles. Open Circles, tap the account icon and choose **Delete account**, or email us. We remove your profile, rough location, hosted albums, pending requests and reactions. In albums hosted by others, post records may retain a technical account ID and encrypted content. We replace the stored author label with “Former member” where present. Other members may still have copies. See [how to delete your account](delete-account.html).
 
-## 8. Children and Young People
-InFrame is not directed to children under 13. If we learn that a child under 13 has created a Circles account, we will delete it.
+## 8. Age requirement
 
-The App asks whether you are 15 or younger, or 16 or older. The answer stays on your device. In the Netherlands you can agree to the use of your data yourself from the age of 16, and we use that age everywhere. People of 15 or younger:
+InFrame is for people aged 16 and over. The app saves your confirmation on your device. It does not ask for your birth date or identity documents. Confirming your age does not grant permission for advertising, tracking or analytics.
 
-- see no ads and get no questions about ads or tracking;
-- are never measured through the Meta SDK;
-- cannot turn on usage statistics.
-
-In the Netherlands you can use the rights in section 7 yourself from the age of 12. A parent or guardian can also contact us at **3dlight.mail@gmail.com**.
+If you are under 16, do not confirm or continue. If you already have an account, you or your parent or guardian can contact **3dlight.mail@gmail.com** for help with access or deletion without passing the age screen.
 
 ## 9. Security Measures
 We implement technical and organizational measures to protect personal data:
@@ -157,7 +158,7 @@ We do not use automated decision-making or profiling that produces legal or simi
 ## 11. Mandatory vs. Optional Data
 Certain data is necessary to use core App features:
 
-- **Mandatory:** Camera access is required to capture scene and selfie photos. Saving composites requires access to your photo library. Basic device information may be processed to ensure the App functions properly and to prevent fraud.
+- **Mandatory:** In the release with Friends, you must confirm you are at least 16. Camera access is required to capture scene and selfie photos. Saving composites requires access to your photo library. Basic device information may be processed to ensure the App functions properly and to prevent fraud.
 - **Optional:** Location tagging, personalized ads, diagnostics sharing, and purchasing the ad-free upgrade are optional. If you decline optional permissions, certain features (such as location captions or personalized ads) will not be available, but the core photo experience will remain usable.
 
 ## 12. Changes to This Policy
@@ -166,7 +167,7 @@ We may update this Privacy Policy as the App evolves or to comply with new legal
 1. Update the "Last updated" date at the top of this document; and
 2. Provide notice within the App (for example, through an in-app message or TestFlight release notes) or via the App Store listing before the changes take effect when required.
 
-If you continue to use the App after the updated policy becomes effective, you acknowledge the revised terms. We encourage you to review this Privacy Policy regularly.
+Where a change requires consent, we will ask for it separately.
 
 ## 13. Contact Us
 If you have questions, concerns, or feedback about this Privacy Policy, please contact us:
@@ -175,7 +176,3 @@ If you have questions, concerns, or feedback about this Privacy Policy, please c
 Email: **3dlight.mail@gmail.com**  
 
 We will respond to your request as soon as reasonably possible and within the time frames required by applicable law.
-
----
-
-This Privacy Policy is designed to comply with the GDPR, UK GDPR, CCPA/CPRA, and other applicable privacy laws. It is written in plain language so you can understand how InFrame handles your data.

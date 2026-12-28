@@ -1,20 +1,22 @@
 # InFrame Terms of Use
 
-**Effective date:** September 16, 2025
+**Effective date:** December 27, 2026
 
 ## 1. Acceptance
+You must be at least 16 to use InFrame. Confirming your age does not grant tracking or advertising consent.
+
 By installing, accessing, or using InFrame ("App"), you agree to these Terms of Use ("Terms"). If you do not agree, do not use the App.
 
 ## 2. Beta Status
 The App is currently provided as a beta preview. Features may change, may contain bugs, and your content may be lost. We make no guarantees of uptime, data retention, or compatibility.
 
 ## 3. License
-We grant you a limited, revocable, non-transferable license to use the App for personal, non-commercial purposes on Apple-branded devices that you own or control.
+We grant you a limited, revocable, non-transferable license to use the App for personal, non-commercial purposes on iOS and Android devices that you own or control.
 
 ## 4. User Content
 - You are responsible for the photos, location data, and other content you capture or import while using the App.
 - Obtain consent before photographing or sharing images of others where required by law.
-- You retain ownership of your content but grant us a limited license to store it locally on your device as needed to operate the App.
+- You retain ownership of your content but grant us a limited license to store it on your device and, when you choose Friends or Circles, transmit and store it to deliver it to your chosen recipients.
 
 ## 5. Prohibited Conduct
 You agree not to:
